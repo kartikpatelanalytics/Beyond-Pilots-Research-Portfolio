@@ -1,0 +1,1 @@
+case_id,review_id,review_time,gate_version,current_sites,proposed_next_sites,criterion_id,criterion_tier,evidence_ref,threshold_definition,threshold_version,observed_value,unit,status,evidence_quality,decision,reason,reviewer_role,next_review_time

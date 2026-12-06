@@ -1,0 +1,52 @@
+table,column,unit,definition,provenance
+stores,store_id,ID,Fictional site identifier,synthetic
+stores,reference_sector,category,Reference attendance sector; not actual business type,proxy
+stores,pool_id,ID,Fictional support pool,synthetic
+stores,rollout_rank,rank,Random nested ordering (not a policy choice),synthetic
+stores,baseline_meals,meals/day,Reference attendance median with small synthetic jitter,data-informed
+stores,scheduled_operational_staff,people,Scheduled frontline workers,assumed
+stores,scheduled_managers,people,Scheduled trained managers,assumed
+stores,review_minutes_per_manager_nominal,min,Nominal review allowance for each on-duty manager,assumed
+stores,manager_skill_assumption,index,Hypothetical ability index; not observed,assumed
+stores,weekday_multiplier_0,ratio,Reference median attendance ratio for weekday 0 (Mon=0),data-informed
+stores,weekday_multiplier_1,ratio,Reference median attendance ratio for weekday 1 (Mon=0),data-informed
+stores,weekday_multiplier_2,ratio,Reference median attendance ratio for weekday 2 (Mon=0),data-informed
+stores,weekday_multiplier_3,ratio,Reference median attendance ratio for weekday 3 (Mon=0),data-informed
+stores,weekday_multiplier_4,ratio,Reference median attendance ratio for weekday 4 (Mon=0),data-informed
+calendar,date,date,Fictional calendar date,synthetic
+calendar,day_index,day,Days relative to experiment start,synthetic
+calendar,day_of_week,index,"Monday=0, Sunday=6",calendar
+calendar,phase,category,Warmup or experiment,design
+calendar,open_day,flag,1 weekdays; 0 weekends,assumed
+calendar,common_demand_factor,ratio,"Shared exogenous demand shock, zero when closed",assumed
+store_days,store_id,ID,Foreign key to stores,synthetic
+store_days,date,date,Foreign key to calendar,synthetic
+store_days,potential_meal_demand,meals/day,Synthetic potential demand; not sales or served meals; hidden until realised,data-informed + assumed
+store_days,frontline_staff_present,people,Scheduled frontline staff present after absence,assumed
+store_days,managers_present,people,Scheduled managers present after absence,assumed
+store_days,frontline_staff_minutes,minutes,Frontline staffing minutes available before operational allocation,assumed
+store_days,manager_shift_minutes,minutes,Total on-duty manager shift capacity,assumed
+store_days,nominal_review_minutes_available,minutes,Nominal review time before competition for tasks,assumed
+store_days,u_external_incident,"uniform [0,1)",Compare with configured incident probability; hidden exogenous draw,synthetic
+store_days,u_incident_priority,"uniform [0,1)",Inverse CDF of incident_priority_proxy; hidden exogenous draw,synthetic
+store_days,u_incident_hour,"uniform [0,1)",Inverse CDF of incident_hour_proxy; hidden exogenous draw,synthetic
+store_days,u_supplier_disruption,"uniform [0,1)",Compare with configured disruption probability; hidden exogenous draw,synthetic
+support_pools,pool_id,ID,Fictional pool identifier,synthetic
+support_pools,nominal_specialists,people,Baseline available specialist headcount; use only during operational hours,assumed
+support_pools,productive_minutes_per_specialist,min/day,Nominal productive minutes per specialist,assumed
+stress_scenarios,scenario,category,Scenario scenario; default neutral outside interval,assumed
+stress_scenarios,start_day_inclusive,day,Scenario start day inclusive; default neutral outside interval,assumed
+stress_scenarios,end_day_inclusive,day,Scenario end day inclusive; default neutral outside interval,assumed
+stress_scenarios,demand_multiplier,ratio,Scenario demand multiplier; default neutral outside interval,assumed
+stress_scenarios,staff_availability_multiplier,ratio,Scenario staff availability multiplier; default neutral outside interval,assumed
+stress_scenarios,external_incident_probability_multiplier,ratio,Scenario external incident probability multiplier; default neutral outside interval,assumed
+stress_scenarios,supplier_disruption_probability_multiplier,ratio,Scenario supplier disruption probability multiplier; default neutral outside interval,assumed
+assumptions,parameter,parameter-dependent,Parameter name,assumed
+assumptions,baseline,parameter-dependent,Tentative baseline,assumed
+assumptions,sensitivity_low,parameter-dependent,Proposed lower test value,assumed
+assumptions,sensitivity_high,parameter-dependent,Proposed upper test value,assumed
+assumptions,provenance,parameter-dependent,Evidence status,assumed
+incident_hour_proxy,hour_local,category,"Opening hour from real IT events, restricted to 08–15",UCI proxy
+incident_hour_proxy,probability,fraction,Normalised empirical frequency within this proxy,UCI proxy
+incident_priority_proxy,priority,category,Opening priority from one row per real IT incident,UCI proxy
+incident_priority_proxy,probability,fraction,Normalised empirical frequency within this proxy,UCI proxy

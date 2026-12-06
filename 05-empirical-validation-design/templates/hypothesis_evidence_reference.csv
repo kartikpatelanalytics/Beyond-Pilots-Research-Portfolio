@@ -1,0 +1,8 @@
+hypothesis,primary_evidence,counterevidence,limitations
+H1,"Required review workload, trained capacity, deadline misses",Stable controls in comparable high pressure,Workload/capacity distinction; common eligible tasks
+H2,Independent candidate/executed audits across review strata,Poor review coverage but unchanged execution accuracy; harmful switches,No independent audit = undetected errors inconclusive
+H3,Time-valid adaptive/static comparison over common load,Adaptive response displaces operations or fails to improve accuracy,Reverse causation and capacity confounding
+H4,Technology and governance variation; audit,Technology alone suffices; substitution,No overlap => no interaction estimate
+H5,"Unresolved requests at arrival, capacity, deadlines",Timely support under bursts,No timestamps/pool linkage => no event-level concurrency
+H6,"Lagged audits, waste/stockout/service, verified destination",Waste lower at expense of unmet demand; no verified recovery,No circularity inference from waste reduction alone
+H7,"Dated strategies, site-days, costs, common periods",Direct/fixed/non-AI equally good or better,Few programmes; strategy selection; no causal ranking

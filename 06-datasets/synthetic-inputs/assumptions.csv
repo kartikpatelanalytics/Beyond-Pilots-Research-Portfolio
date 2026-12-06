@@ -1,0 +1,13 @@
+parameter,baseline,sensitivity_low,sensitivity_high,provenance
+external_incident_probability_per_open_store_day,0.03,0.005,0.1,assumed; proxy timing/priority only
+supplier_disruption_probability_per_open_store_day,0.01,0.001,0.05,assumed
+frontline_shift_minutes,480.0,360.0,600.0,assumed
+manager_shift_minutes,480.0,360.0,600.0,assumed
+staff_attendance_probability,0.95,0.85,0.99,assumed
+common_demand_factor_sd,0.05,0.0,0.15,assumed; independent of policy
+central_specialists_per_pool,2.0,1.0,6.0,assumed; compare resource-matched policies
+central_productive_minutes_per_specialist,360.0,240.0,420.0,assumed
+central_service_effort_minutes,20.0,5.0,60.0,assumed; not UCI elapsed resolution
+review_effort_minutes,10.0,5.0,30.0,assumed
+review_deadline_minutes,60.0,15.0,120.0,assumed; not validated safety threshold
+rollout_fixed_stage_interval_days,28.0,14.0,56.0,assumed

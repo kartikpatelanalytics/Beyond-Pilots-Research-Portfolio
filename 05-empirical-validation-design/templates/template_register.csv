@@ -1,0 +1,20 @@
+table_name,grain_purpose
+case_register,One coded programme; select failures and success; no organisation name.
+site_period,One site/time interval; comparable boundaries; due review denominator.
+decision_audit,"One independently sampled decision; correctness by independent reference, not model confidence; known sampling probability."
+support_request,One request; include unresolved and pool context to reconstruct backlog; no staff name.
+pool_period,One shared pool interval; pool may serve multiple programmes.
+rollout_event,Dated decisions; go/hold/rollback/stop separate from actual execution.
+cost_period,One cost interval; no double-counting; cost categories and delay assumptions documented.
+evidence_register,Coded references only; restricted documents remain in approved storage.
+missingness_log,One cell/field exception; unavailable not_recorded withheld not_applicable unknown censored invalid denominator_zero are distinct.
+case_coverage,"Aggregate counts only, no participant contacts."
+interview_chart,One excerpt/claim; store transcripts exclusively in approved system.
+expert_item_review,One expert-item judgement; no invented values.
+cognitive_test,One tested item per participant; no names.
+practice_survey,"Long format, response_status valid or not_applicable, not_known, declined; no response value if not valid."
+vignette_response,One response per scenario; order randomised if possible.
+gate_decision,One criterion per readiness review; missing mandatory or minimum evidence => hold.
+joint_display,One integrated claim; link scope exact/approximate/contextual/unlinked; no unsupported causal inference.
+protocol_deviation,Version decisions; distinguish pre-outcome and post-outcome changes.
+item_revision,Log all changes and dissent after expert review.

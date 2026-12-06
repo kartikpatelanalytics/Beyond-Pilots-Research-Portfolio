@@ -1,0 +1,10 @@
+criterion_id,tier,domain,evidence_required,rule
+G01,1,Critical controls,Applicable safety and compliance evidence; unresolved exceptions,Fail or missing required evidence => hold; rollback if approved protocol requires
+G02,1,Ownership,Dated escalation authority and accountable role,Fail or missing => hold
+G03,1,Fallback,Tested fallback and rollback,Fail or missing => hold
+G04,2,Accuracy,Independent candidate/executed audit and uncertainty,Meet locally agreed task-specific minimum
+G05,2,Capacity,Qualified time and peak-load challenge,Meet minimum and reserve; not simply review completion
+G06,2,Support,Linked deadline and congestion stress evidence,Meet minima; no tickets not proof
+G07,2,Resource and service,Service/stockout/waste/recovery boundaries,Meet each relevant minimum
+G08,2,Resilience,Recovery performance under representative stress,Meet minimum
+G09,3,Incremental value,"Incremental total benefits less all costs vs feasible fallback, including delay and uncertainty","Proceed only where justified, with named decision owner"

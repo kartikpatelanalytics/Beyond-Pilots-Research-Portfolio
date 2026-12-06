@@ -1,0 +1,25 @@
+{
+  "seed": 20261206,
+  "stores": 500,
+  "calendar_days": 421,
+  "warmup_calendar_days": 56,
+  "experiment_calendar_days": 365,
+  "store_day_rows": 210500,
+  "open_store_day_rows": 150500,
+  "experiment_open_days": 261,
+  "store_sector_counts": {
+    "school": 267,
+    "preschool": 233
+  },
+  "synthetic_open_day_demand_quantiles": {
+    "0": 2.0,
+    "0.25": 32.0,
+    "0.5": 66.0,
+    "0.75": 114.0,
+    "0.95": 467.0,
+    "1": 1057.0
+  },
+  "zero_frontline_staff_open_days": 153,
+  "zero_manager_open_days": 6667,
+  "validation": "All structural and bound assertions passed. Not empirical validation."
+}

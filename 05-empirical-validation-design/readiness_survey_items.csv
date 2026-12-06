@@ -1,0 +1,21 @@
+id,domain,hypothesis,draft_statement
+Q01,Operational pressure,H1,Required review and operational work are measured in the same time window.
+Q02,Operational pressure,H1,Trained review capacity is recorded before deployment expands.
+Q03,Operational pressure,H1,Periods of zero available review capacity are explicitly recorded.
+Q04,Control effectiveness,H2,Both reviewed and unreviewed AI decisions are independently sampled for accuracy.
+Q05,Control effectiveness,H2,Missed detection is distinguished from failed correction.
+Q06,Control effectiveness,H2,Fallback changes are assessed for unintended deterioration in decision quality.
+Q07,Adaptive governance,H3,Clear workload or risk triggers determine when oversight resources are reallocated.
+Q08,Adaptive governance,H3,Unfinished operational tasks are monitored when managers prioritise reviews.
+Q09,Adaptive governance,H3,Staff have authority to pause deployment for unresolved risks.
+Q10,Technical capability,H4,AI performance is compared with an independently audited non-AI baseline.
+Q11,Technical capability,H4,Model changes are evaluated before deployment at further sites.
+Q12,Support capacity,H5,Outstanding support requests are tracked at arrival.
+Q13,Support capacity,H5,Linked review deadlines are monitored separately from generic ticket resolution times.
+Q14,Support capacity,H5,Shared support capacity is stress-tested for correlated demand peaks.
+Q15,Resource efficiency,H6,Waste and stockouts are measured alongside AI decision accuracy.
+Q16,Resource efficiency,H6,Recovery destination and quantities are verified independently of forecast improvement.
+Q17,Phased rollout,H7,Expansion decisions use documented capacity and performance evidence.
+Q18,Phased rollout,H7,Cost and service comparisons account for time spent at each deployment scale.
+Q19,Phased rollout,H7,A rollback procedure has been tested for critical failures.
+Q20,Phased rollout,H7,Incremental benefits and costs are compared with the non-AI alternative.
