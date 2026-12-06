@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "9d1534834b3f73b4e36105af0f06036526aa00bace637af0b13970380e78da7c",
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "runs": 108,
+  "core_runs": 72,
+  "factorial_runs": 24,
+  "daily_rows": 28188,
+  "active_detail_rows": 241200,
+  "tickets": 10260,
+  "gate_records_core_adaptive": 156,
+  "gate_reconstruction_pass": 156,
+  "note": "Synthetic exploratory analysis, three seeds and fixed inputs. No p-values, inferential intervals, or empirical validation."
+}

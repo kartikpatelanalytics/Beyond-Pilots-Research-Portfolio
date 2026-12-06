@@ -1,0 +1,22 @@
+{
+  "passed": 16,
+  "failed": 0,
+  "checks": {
+    "all_outputs_present": true,
+    "six_figures": true,
+    "core_72": true,
+    "factorial_24": true,
+    "H7_paired_failure": true,
+    "H7_none_comparator_all": true,
+    "H4_interaction": true,
+    "H3_stress_interaction": true,
+    "H7_common_windows_36": true,
+    "H7_common_failure_error_zero": true,
+    "H7_setup_cost_included": true,
+    "sensitivity_matched": true,
+    "gates_reconstructed": true,
+    "MCSE_n_three": true,
+    "H2_residual_retained": true,
+    "no_missing_active_detail_groups": true
+  }
+}

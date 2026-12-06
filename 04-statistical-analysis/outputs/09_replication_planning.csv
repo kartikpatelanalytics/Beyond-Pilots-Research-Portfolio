@@ -1,0 +1,106 @@
+hypothesis,context,metric,n_pilot,pilot_sd,pilot_mcse,illustrative_target_mcse,plug_in_replicates,zero_pilot_sd
+H1,demand_peak-baseline,local_miss_pp,3,0.03464101615137732,0.01999999999999987,0.1,3,False
+H1,demand_peak-baseline,local_miss_pp,3,0.03464101615137732,0.01999999999999987,0.25,3,False
+H1,demand_peak-baseline,local_miss_pp,3,0.03464101615137732,0.01999999999999987,0.5,3,False
+H1,staff_shortage-baseline,local_miss_pp,3,0.4200000000000012,0.24248711305964354,0.1,18,False
+H1,staff_shortage-baseline,local_miss_pp,3,0.4200000000000012,0.24248711305964354,0.25,3,False
+H1,staff_shortage-baseline,local_miss_pp,3,0.4200000000000012,0.24248711305964354,0.5,3,False
+H1,support_burst-baseline,local_miss_pp,3,0.0,0.0,0.1,3,True
+H1,support_burst-baseline,local_miss_pp,3,0.0,0.0,0.25,3,True
+H1,support_burst-baseline,local_miss_pp,3,0.0,0.0,0.5,3,True
+H1,supplier_disruption-baseline,local_miss_pp,3,0.0,0.0,0.1,3,True
+H1,supplier_disruption-baseline,local_miss_pp,3,0.0,0.0,0.25,3,True
+H1,supplier_disruption-baseline,local_miss_pp,3,0.0,0.0,0.5,3,True
+H1,compound_stress-baseline,local_miss_pp,3,0.40513372277969145,0.2339040639046501,0.1,17,False
+H1,compound_stress-baseline,local_miss_pp,3,0.40513372277969145,0.2339040639046501,0.25,3,False
+H1,compound_stress-baseline,local_miss_pp,3,0.40513372277969145,0.2339040639046501,0.5,3,False
+H3,high,local_miss_pp,3,0.8271235296697427,0.47753999250789936,0.1,69,False
+H3,high,local_miss_pp,3,0.8271235296697427,0.47753999250789936,0.25,11,False
+H3,high,local_miss_pp,3,0.8271235296697427,0.47753999250789936,0.5,3,False
+H3,low,local_miss_pp,3,0.8403174003514023,0.4851574772976087,0.1,71,False
+H3,low,local_miss_pp,3,0.8403174003514023,0.4851574772976087,0.25,12,False
+H3,low,local_miss_pp,3,0.8403174003514023,0.4851574772976087,0.5,3,False
+H4,baseline,active_error_pp,3,0.08907881123676482,0.051429675646638036,0.1,3,False
+H4,baseline,active_error_pp,3,0.08907881123676482,0.051429675646638036,0.25,3,False
+H4,baseline,active_error_pp,3,0.08907881123676482,0.051429675646638036,0.5,3,False
+H4,compound_stress,active_error_pp,3,0.1049645570558218,0.06060131527154856,0.1,3,False
+H4,compound_stress,active_error_pp,3,0.1049645570558218,0.06060131527154856,0.25,3,False
+H4,compound_stress,active_error_pp,3,0.1049645570558218,0.06060131527154856,0.5,3,False
+H5,support_burst-baseline,linked_timely_pp,3,2.4752115985569003,1.4290640827281105,0.1,613,False
+H5,support_burst-baseline,linked_timely_pp,3,2.4752115985569003,1.4290640827281105,0.25,99,False
+H5,support_burst-baseline,linked_timely_pp,3,2.4752115985569003,1.4290640827281105,0.5,25,False
+H5,compound_stress-baseline,linked_timely_pp,3,1.7637241809924435,1.0182866306722396,0.1,312,False
+H5,compound_stress-baseline,linked_timely_pp,3,1.7637241809924435,1.0182866306722396,0.25,50,False
+H5,compound_stress-baseline,linked_timely_pp,3,1.7637241809924435,1.0182866306722396,0.5,13,False
+H7,baseline / adaptive-direct,failure_cost,3,36978.74265146576,21349.687024117655,1000.0,1368,False
+H7,baseline / adaptive-direct,failure_cost,3,36978.74265146576,21349.687024117655,5000.0,55,False
+H7,baseline / adaptive-direct,failure_cost,3,36978.74265146576,21349.687024117655,10000.0,14,False
+H7,demand_peak / adaptive-direct,failure_cost,3,28940.11243499237,16708.58170472088,1000.0,838,False
+H7,demand_peak / adaptive-direct,failure_cost,3,28940.11243499237,16708.58170472088,5000.0,34,False
+H7,demand_peak / adaptive-direct,failure_cost,3,28940.11243499237,16708.58170472088,10000.0,9,False
+H7,staff_shortage / adaptive-direct,failure_cost,3,29026.86024328731,16758.665575191575,1000.0,843,False
+H7,staff_shortage / adaptive-direct,failure_cost,3,29026.86024328731,16758.665575191575,5000.0,34,False
+H7,staff_shortage / adaptive-direct,failure_cost,3,29026.86024328731,16758.665575191575,10000.0,9,False
+H7,support_burst / adaptive-direct,failure_cost,3,37060.59314937273,21396.94343111755,1000.0,1374,False
+H7,support_burst / adaptive-direct,failure_cost,3,37060.59314937273,21396.94343111755,5000.0,55,False
+H7,support_burst / adaptive-direct,failure_cost,3,37060.59314937273,21396.94343111755,10000.0,14,False
+H7,supplier_disruption / adaptive-direct,failure_cost,3,37035.55723558105,21382.488939550512,1000.0,1372,False
+H7,supplier_disruption / adaptive-direct,failure_cost,3,37035.55723558105,21382.488939550512,5000.0,55,False
+H7,supplier_disruption / adaptive-direct,failure_cost,3,37035.55723558105,21382.488939550512,10000.0,14,False
+H7,compound_stress / adaptive-direct,failure_cost,3,28853.554834427825,16658.607650734535,1000.0,833,False
+H7,compound_stress / adaptive-direct,failure_cost,3,28853.554834427825,16658.607650734535,5000.0,34,False
+H7,compound_stress / adaptive-direct,failure_cost,3,28853.554834427825,16658.607650734535,10000.0,9,False
+H7,baseline / adaptive-direct,network_error_pp,3,0.1853809684222421,0.10702975202121501,0.1,4,False
+H7,baseline / adaptive-direct,network_error_pp,3,0.1853809684222421,0.10702975202121501,0.25,3,False
+H7,baseline / adaptive-direct,network_error_pp,3,0.1853809684222421,0.10702975202121501,0.5,3,False
+H7,demand_peak / adaptive-direct,network_error_pp,3,0.1186601852927088,0.0685084899208363,0.1,3,False
+H7,demand_peak / adaptive-direct,network_error_pp,3,0.1186601852927088,0.0685084899208363,0.25,3,False
+H7,demand_peak / adaptive-direct,network_error_pp,3,0.1186601852927088,0.0685084899208363,0.5,3,False
+H7,staff_shortage / adaptive-direct,network_error_pp,3,0.122809536255974,0.0709041188164397,0.1,3,False
+H7,staff_shortage / adaptive-direct,network_error_pp,3,0.122809536255974,0.0709041188164397,0.25,3,False
+H7,staff_shortage / adaptive-direct,network_error_pp,3,0.122809536255974,0.0709041188164397,0.5,3,False
+H7,support_burst / adaptive-direct,network_error_pp,3,0.18722477471905272,0.10809427408301213,0.1,4,False
+H7,support_burst / adaptive-direct,network_error_pp,3,0.18722477471905272,0.10809427408301213,0.25,3,False
+H7,support_burst / adaptive-direct,network_error_pp,3,0.18722477471905272,0.10809427408301213,0.5,3,False
+H7,supplier_disruption / adaptive-direct,network_error_pp,3,0.1853809684222421,0.10702975202121501,0.1,4,False
+H7,supplier_disruption / adaptive-direct,network_error_pp,3,0.1853809684222421,0.10702975202121501,0.25,3,False
+H7,supplier_disruption / adaptive-direct,network_error_pp,3,0.1853809684222421,0.10702975202121501,0.5,3,False
+H7,compound_stress / adaptive-direct,network_error_pp,3,0.11914415176602047,0.06878790809448156,0.1,3,False
+H7,compound_stress / adaptive-direct,network_error_pp,3,0.11914415176602047,0.06878790809448156,0.25,3,False
+H7,compound_stress / adaptive-direct,network_error_pp,3,0.11914415176602047,0.06878790809448156,0.5,3,False
+H7,baseline / adaptive-fixed,failure_cost,3,26813.914952563966,15481.021015890537,1000.0,719,False
+H7,baseline / adaptive-fixed,failure_cost,3,26813.914952563966,15481.021015890537,5000.0,29,False
+H7,baseline / adaptive-fixed,failure_cost,3,26813.914952563966,15481.021015890537,10000.0,8,False
+H7,demand_peak / adaptive-fixed,failure_cost,3,20009.90834561718,11552.725969801819,1000.0,401,False
+H7,demand_peak / adaptive-fixed,failure_cost,3,20009.90834561718,11552.725969801819,5000.0,17,False
+H7,demand_peak / adaptive-fixed,failure_cost,3,20009.90834561718,11552.725969801819,10000.0,5,False
+H7,staff_shortage / adaptive-fixed,failure_cost,3,19627.63586757203,11332.020851698666,1000.0,386,False
+H7,staff_shortage / adaptive-fixed,failure_cost,3,19627.63586757203,11332.020851698666,5000.0,16,False
+H7,staff_shortage / adaptive-fixed,failure_cost,3,19627.63586757203,11332.020851698666,10000.0,4,False
+H7,support_burst / adaptive-fixed,failure_cost,3,26813.914952563966,15481.021015890537,1000.0,719,False
+H7,support_burst / adaptive-fixed,failure_cost,3,26813.914952563966,15481.021015890537,5000.0,29,False
+H7,support_burst / adaptive-fixed,failure_cost,3,26813.914952563966,15481.021015890537,10000.0,8,False
+H7,supplier_disruption / adaptive-fixed,failure_cost,3,26821.59529806781,15485.455265434652,1000.0,720,False
+H7,supplier_disruption / adaptive-fixed,failure_cost,3,26821.59529806781,15485.455265434652,5000.0,29,False
+H7,supplier_disruption / adaptive-fixed,failure_cost,3,26821.59529806781,15485.455265434652,10000.0,8,False
+H7,compound_stress / adaptive-fixed,failure_cost,3,20031.477056955468,11565.178671099053,1000.0,402,False
+H7,compound_stress / adaptive-fixed,failure_cost,3,20031.477056955468,11565.178671099053,5000.0,17,False
+H7,compound_stress / adaptive-fixed,failure_cost,3,20031.477056955468,11565.178671099053,10000.0,5,False
+H7,baseline / adaptive-fixed,network_error_pp,3,0.18393571524508157,0.1061953347103342,0.1,4,False
+H7,baseline / adaptive-fixed,network_error_pp,3,0.18393571524508157,0.1061953347103342,0.25,3,False
+H7,baseline / adaptive-fixed,network_error_pp,3,0.18393571524508157,0.1061953347103342,0.5,3,False
+H7,demand_peak / adaptive-fixed,network_error_pp,3,0.11958033842637777,0.06903974058025576,0.1,3,False
+H7,demand_peak / adaptive-fixed,network_error_pp,3,0.11958033842637777,0.06903974058025576,0.25,3,False
+H7,demand_peak / adaptive-fixed,network_error_pp,3,0.11958033842637777,0.06903974058025576,0.5,3,False
+H7,staff_shortage / adaptive-fixed,network_error_pp,3,0.12270190962483928,0.0708419805519821,0.1,3,False
+H7,staff_shortage / adaptive-fixed,network_error_pp,3,0.12270190962483928,0.0708419805519821,0.25,3,False
+H7,staff_shortage / adaptive-fixed,network_error_pp,3,0.12270190962483928,0.0708419805519821,0.5,3,False
+H7,support_burst / adaptive-fixed,network_error_pp,3,0.18393571524508157,0.1061953347103342,0.1,4,False
+H7,support_burst / adaptive-fixed,network_error_pp,3,0.18393571524508157,0.1061953347103342,0.25,3,False
+H7,support_burst / adaptive-fixed,network_error_pp,3,0.18393571524508157,0.1061953347103342,0.5,3,False
+H7,supplier_disruption / adaptive-fixed,network_error_pp,3,0.18393571524508157,0.1061953347103342,0.1,4,False
+H7,supplier_disruption / adaptive-fixed,network_error_pp,3,0.18393571524508157,0.1061953347103342,0.25,3,False
+H7,supplier_disruption / adaptive-fixed,network_error_pp,3,0.18393571524508157,0.1061953347103342,0.5,3,False
+H7,compound_stress / adaptive-fixed,network_error_pp,3,0.11959261386210522,0.06904682780637743,0.1,3,False
+H7,compound_stress / adaptive-fixed,network_error_pp,3,0.11959261386210522,0.06904682780637743,0.25,3,False
+H7,compound_stress / adaptive-fixed,network_error_pp,3,0.11959261386210522,0.06904682780637743,0.5,3,False

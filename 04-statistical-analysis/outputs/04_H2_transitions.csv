@@ -1,0 +1,13 @@
+scenario,action,wrong_candidate,executed_wrong,n
+baseline,switch,False,False,2429
+baseline,switch,False,True,2035
+baseline,switch,True,False,2216
+baseline,switch,True,True,9307
+baseline,unchanged,False,False,49052
+baseline,unchanged,True,True,55561
+compound_stress,switch,False,False,2483
+compound_stress,switch,False,True,2060
+compound_stress,switch,True,False,2264
+compound_stress,switch,True,True,9338
+compound_stress,unchanged,False,False,48122
+compound_stress,unchanged,True,True,56333
