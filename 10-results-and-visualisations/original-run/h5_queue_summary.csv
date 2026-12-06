@@ -1,0 +1,17 @@
+scenario,kind,concurrency_band,n,mean_wait,max_wait,linked_timely_rate
+baseline,external,0,2767,379.75424647632815,3960,
+baseline,external,1–2,985,419.8172588832487,3980,
+baseline,external,3–5,95,174.52631578947367,3920,
+baseline,external,6+,4,60.0,60,
+baseline,linked,0,285,0.0,0,1.0
+baseline,linked,1–2,515,7.805825242718447,20,1.0
+baseline,linked,3–5,143,25.734265734265733,40,1.0
+baseline,linked,6+,4,60.0,60,0.0
+compound_stress,external,0,2839,381.6836914406481,3960,
+compound_stress,external,1–2,1144,437.02797202797206,3980,
+compound_stress,external,3–5,223,254.8878923766816,3920,
+compound_stress,external,6+,87,91.26436781609195,1080,
+compound_stress,linked,0,275,0.0,0,1.0
+compound_stress,linked,1–2,531,8.39924670433145,20,1.0
+compound_stress,linked,3–5,230,28.956521739130434,40,1.0
+compound_stress,linked,6+,133,81.203007518797,160,0.0

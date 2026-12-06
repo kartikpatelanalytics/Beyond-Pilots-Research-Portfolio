@@ -1,0 +1,25 @@
+{
+  "python": "3.11.18",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "replicates": 3,
+  "arms_per_seed": 36,
+  "quick": false,
+  "input_sha256": {
+    "assumptions.csv": "7f182f07e52e06f337b88eed29d3e157868cd1ee8711232a3ab5eb89a3f9337c",
+    "calendar.csv": "05bc31da07e8d5fcb56d51c0e45bc6d09708fdc0557d502be7b81eaff19fdc4a",
+    "data_dictionary.csv": "3f12a3fa7c73f420d1fab59088445e402df2013ae809c2848d00c5b07bc3db44",
+    "incident_hour_proxy.csv": "f487a26412fe1ea2b9607de433b7589718d7ff512e4a837eda6ed94abfb5bd96",
+    "incident_priority_proxy.csv": "b1a2164cf5c008f1e2acb3ff556889c0c2b49cf9ef99531175b6f38bad9bd3c2",
+    "store_days.csv": "54fc47291e9b028d4eeb2fa93c3c4ce5973ab5f69861ee873cccde579e7f16de",
+    "stores.csv": "1aba177a77e92bc000c4f935648ca8f36a6e3ac1f08c164cb545b47b7762a212",
+    "stress_scenarios.csv": "a7d11b9a1aef6b86c48f7feb837ec97ea52768722e1ab3fc96d10a46ed87c8a6",
+    "support_pools.csv": "37f62a791da6395d008ac8e63db982492b994e1aa9a17d0fd6af549f9a97012d"
+  },
+  "seeds": [
+    20261206,
+    20261207,
+    20261208
+  ],
+  "warning": "Synthetic inputs fixed across seeds; no empirical inference. Detail examples cover direct baseline and compound stress, first seed only."
+}

@@ -1,0 +1,4 @@
+R ANALYSIS COMPLETE
+Descriptive comparisons across paired seeds only.
+No p-values: seeds are conditional on a single synthetic input dataset.
+Rollout arms have unequal AI exposure; lower costs do not imply superior performance at equal adoption.

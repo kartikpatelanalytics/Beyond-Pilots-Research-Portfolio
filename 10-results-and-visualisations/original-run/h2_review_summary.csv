@@ -1,0 +1,5 @@
+scenario,governed,n,candidate_errors,executed_errors,corrected,harmful_changes
+baseline,False,7401,3782,3782,0,0
+baseline,True,113199,63302,63121,2216,2035
+compound_stress,False,8245,4431,4431,0,0
+compound_stress,True,112355,63504,63300,2264,2060
