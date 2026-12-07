@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-This MIT licence covers the source code (.py and .R files) only. Reports,
-notebooks, documentation and synthetic derived data are licensed under
-CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Third-party
-source datasets remain under their own licences; see 06-datasets/SOURCES.md.
