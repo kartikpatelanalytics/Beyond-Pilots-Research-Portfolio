@@ -1,37 +1,62 @@
 # Beyond Pilots: Research Portfolio
 
-**Kartik Patel — Independent, AI-assisted pre-doctoral research preparation (December 2026).**
+**Kartik Patel | Independent, AI-assisted pre-doctoral research preparation | December 2026**
 
-This portfolio explores the socio-technical challenges of scaling AI in digitally enabled circular supply chains. It is aligned with the advertised University of Exeter EPSRC Doctoral Landscape Award topic, but is not university-endorsed or a completed PhD study.
+De-risking the Scale-Up of Artificial Intelligence in Digitally Enabled Circular Supply Chains. This independent portfolio is aligned with the advertised University of Exeter EPSRC Doctoral Landscape Award topic. It is not a university-endorsed study or a completed PhD.
+
+## Start here — for the selection panel
+
+| Recommended reading | What it shows |
+| --- | --- |
+| **[Central Idea and Research Journey (PDF)](13-phd-application-portfolio/Beyond_Pilots_Central_Idea_and_Research_Journey.pdf)** | Visual overview of the main research problem, five stages, model evolution and critical reasoning. |
+| **[Overall Research Report — revised (Word)](12-final-reports/Beyond_Pilots_Overall_Report_REVISED.docx)** | Consolidated academic report with methodology, results, limitations and future research. |
+| [Applicant contribution](13-phd-application-portfolio/CONTRIBUTION.md) | Personal work and AI assistance. |
+| [Skills evidence](13-phd-application-portfolio/SKILLS_EVIDENCE.md) | Evidence of research preparation and learning. |
 
 ## Research question
-How does operational pressure influence AI scaling reliability through degradation of governance and validation controls, and to what extent can adaptive governance mitigate these effects?
 
-## Start here
-- [Final consolidated research report](12-final-reports/Beyond_Pilots_Final_Overall_Research_Report.docx)
-- [My research journey (draft for my factual review)](11-research-journey/RESEARCH_JOURNEY.md)
-- [Skills evidence](13-phd-application-portfolio/SKILLS_EVIDENCE.md)
-- [How to reproduce the experiments](REPRODUCIBILITY.md)
-- [Models and process diagrams](09-models-and-frameworks/FRAMEWORKS.md)
+How does operational pressure influence AI scaling reliability through the degradation of governance and validation controls, and to what extent can adaptive governance mitigate these effects in circular supply chains?
 
-## Five subprojects
-| Stage | Evidence |
+## Five connected subprojects
+
+Read each revised academic report alongside its visual research notebook. Earlier reports and supporting protocols are retained in the original folders for traceability.
+
+| Subproject | Latest academic report | Visual research notebook | Evidence status |
+| --- | --- | --- | --- |
+| 1. [Research foundations](01-research-foundations/) | [Revised report (Word)](01-research-foundations/Beyond_Pilots_Subproject_1_Report_REVISED.docx) | [Visual notebook (PDF)](01-research-foundations/Beyond_Pilots_Subproject_1_My_Visual_Research_Notebook.pdf) | Targeted preliminary review; hypotheses and conceptual framework |
+| 2. [Research methodology](02-research-methodology/) | [Revised report (Word)](02-research-methodology/Beyond_Pilots_Subproject_2_Report_REVISED.docx) | [Visual notebook (PDF)](02-research-methodology/Beyond_Pilots_Subproject_2_My_Visual_Research_Notebook.pdf) | Proposed mixed-methods design; no fieldwork |
+| 3. [Computational simulation](03-computational-simulation/) | [Revised report (Word)](03-computational-simulation/Beyond_Pilots_Subproject_3_Report_REVISED.docx) | [Visual notebook (PDF)](03-computational-simulation/Beyond_Pilots_Subproject_3_My_Visual_Research_Notebook.pdf) | Executed synthetic prototype; not an empirically calibrated model |
+| 4. [Statistical analysis](04-statistical-analysis/) | [Revised report (Word)](04-statistical-analysis/Beyond_Pilots_Subproject_4_Report_REVISED.docx) | [Visual notebook (PDF)](04-statistical-analysis/Beyond_Pilots_Subproject_4_My_Visual_Research_Notebook.pdf) | Exploratory synthetic comparisons; no confirmatory tests |
+| 5. [Empirical validation design](05-empirical-validation-design/) | [Revised report (Word)](05-empirical-validation-design/Beyond_Pilots_Subproject_5_Report_REVISED.docx) | [Visual notebook (PDF)](05-empirical-validation-design/Beyond_Pilots_Subproject_5_My_Visual_Research_Notebook.pdf) | Proposed fieldwork and professional validation; no participants |
+
+## Supporting research evidence
+
+| Resource | Contents |
 | --- | --- |
-| 1. Foundations | [Literature, hypotheses and working log](01-research-foundations/) |
-| 2. Methodology | [Research design and companion protocols](02-research-methodology/) |
-| 3. Simulation | [Final computational report](03-computational-simulation/) |
-| 4. Statistics | [Executable analysis, figures and outputs](04-statistical-analysis/) |
-| 5. Validation design | [Proposed fieldwork and readiness evaluation](05-empirical-validation-design/) |
+| [Datasets and provenance](06-datasets/) | Synthetic inputs, source register and data preparation. |
+| [Literature and references](07-literature-and-references/) | Reading notes and citation links, not publisher PDFs. |
+| [Python and R](08-python-and-r/) | Learning scripts, integrated model and analytical code. |
+| [Models and frameworks](09-models-and-frameworks/FRAMEWORKS.md) | Conceptual relationships, computational architecture and proposed readiness framework. |
+| [Outputs and visualisations](10-results-and-visualisations/) | Original simulation archive and exported graphs. |
+| [Statistical analysis outputs](04-statistical-analysis/) | Analytical code, figures, tables and checks. |
+| [Research journey and progress log](11-research-journey/RESEARCH_JOURNEY.md) | Decisions, problems, learning and limitations. |
+| [Reproducibility guide](REPRODUCIBILITY.md) | How to rerun the research and the status of verification. |
 
-Also available: [synthetic inputs and provenance](06-datasets/), [literature and reading notes](07-literature-and-references/), [Python and R scripts](08-python-and-r/), [original results and figures](10-results-and-visualisations/).
+## Key findings — synthetic evidence only
 
-## Key findings
-The integrated model covers 500 fictional sites, 36 configurations and three matched seeds (108 runs, 28,188 network-day records). Adaptive scaling reduced mean cumulative failure cost by 116,104 synthetic units versus direct rollout across 18 matched comparisons, while reducing exposure by 67,933 site-open-days. The non-AI comparator cost less than all 54 matched AI core deployments. At common full adoption, failure cost, error and fulfilment were identical across policies. These are conditional synthetic findings, not observed commercial savings.
- 
+The model covers 500 fictional sites, 36 configurations and three matched seeds (108 runs, 28,188 network-day records). Adaptive rollout reduced mean cumulative failure cost by 116,104 synthetic units versus direct rollout across 18 matched comparisons, while reducing exposure by 67,933 AI site-open-days. The non-AI comparator had lower total cost in all 54 matched AI core deployments. At common full adoption, failure cost, decision error and fulfilment were identical across the simulated policies.
+
+**Research implication:** readiness should establish whether an AI candidate deserves to be scaled before determining how quickly to scale it. Lower exposure to an inferior candidate does not demonstrate sustained reliability gains.
+
 ![Original simulation rollout and cost](10-results-and-visualisations/original-run/rollout_and_cost.png)
 
 ## Evidence and research integrity
-All sites and operational outputs are synthetic; no primary field data or expert survey responses exist. The literature review is targeted, not systematic. All seven hypotheses remain empirically unevaluated. AI assistance supported literature discussion, design, coding, analysis and drafting. I developed the phased scaling idea, discussed the approach and reran the simulation batch on my Mac. See the [contribution statement](13-phd-application-portfolio/CONTRIBUTION.md).
+
+All sites and operational outputs are synthetic; there is no primary field data or expert survey response. The literature review is targeted, not systematic. All seven hypotheses remain empirically unevaluated. AI assistance supported literature discussion, design, coding, analysis and drafting. I proposed phased rollout and practical governance ideas, discussed the approach and reran the simulation batch on my Mac. See the [contribution statement](13-phd-application-portfolio/CONTRIBUTION.md).
+
+The original reports remain available for provenance; the revised reports and visual notebooks are the preferred reading copies. This document update adds presentation materials, not new experiments or fieldwork. The optional advanced R cross-check remains unexecuted.
 
 ## Data and permissions
-See [source register](06-datasets/SOURCES.md). Original third-party downloads and publisher PDFs are not included. Original source licence records were checked; the attendance-informed derivatives are restricted to non-commercial use; no blanket reuse licence is granted for third-party material. The current package is a staged release candidate, pending final review.
+
+See the [source register](06-datasets/SOURCES.md). Original third-party downloads and publisher PDFs are not included. The attendance-informed synthetic derivatives are restricted to non-commercial use; no blanket reuse licence is granted for third-party material. The portfolio remains subject to applicant review.
+
