@@ -52,7 +52,7 @@ The model covers 500 fictional stores, 36 configurations and three matched seeds
 
 ## Evidence and research integrity
 
-All sites and operational outputs are synthetic; there is no primary field data or expert survey response. The literature review is targeted, not systematic. All seven hypotheses remain empirically unevaluated. AI assistance supported literature discussion, design, coding, analysis and drafting. I proposed phased rollout and practical governance ideas, discussed the approach and reran the simulation batch on my Mac. See the [contribution statement](13-phd-application-portfolio/CONTRIBUTION.md).
+All sites and operational outputs are synthetic; there is no primary field data or expert survey response. The literature review is targeted, not systematic. All seven hypotheses remain empirically unevaluated. AI assistance supported literature discussion, design, coding, analysis and drafting. I proposed phased deployment and the governance interventions, chose the primary outcome and readiness rule, made the research-design decisions on models, plans and evaluation criteria, and reran the simulation batch on my Mac. See the full [contribution statement](13-phd-application-portfolio/CONTRIBUTION.md).
 
 The original reports remain available for provenance; the revised reports and visual notebooks are the preferred reading copies. This update adds presentation materials and reproducibility fixes, not new experiments or fieldwork. The full simulation, the statistical analysis and the base-R cross-check were rerun on 7 December 2026 and reproduced the archived results; see the [reproducibility guide](REPRODUCIBILITY.md).
 
