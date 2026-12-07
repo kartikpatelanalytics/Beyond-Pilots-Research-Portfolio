@@ -1,8 +1,17 @@
 cff-version: 1.2.0
-message: "If you refer to this learning portfolio, please cite it as an independent research preparation project."
+message: "If you refer to this portfolio, please cite it as an independent pre-doctoral research preparation project."
 title: "Beyond Pilots: Research Portfolio"
+abstract: "Independent, AI-assisted pre-doctoral research portfolio on de-risking the scale-up of artificial intelligence in digitally enabled circular supply chains. It contains five connected subprojects: research foundations, mixed-methods design, an agent-based simulation with synthetic data, exploratory statistical analysis and an empirical validation protocol."
 authors:
   - family-names: Patel
     given-names: Kartik
-version: "0.1"
-date-released: 2026-12-06
+repository-code: "https://github.com/kartikpatelanalytics/Beyond-Pilots-Research-Portfolio"
+keywords:
+  - artificial intelligence
+  - scale-up
+  - governance
+  - circular supply chains
+  - agent-based simulation
+license: MIT
+version: "1.0"
+date-released: 2026-12-07

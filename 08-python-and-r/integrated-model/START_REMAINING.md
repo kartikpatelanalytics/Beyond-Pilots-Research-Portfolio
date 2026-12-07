@@ -1,15 +1,15 @@
-# Remaining steps: Beyond Pilots
-1. Extract **all files** in this ZIP directly beside your existing
-   step1_store_agents.py through step5_scale_up.py and stores.csv.
-2. In the existing activated beyond_pilots terminal, run:
-   python -m pip install -r remaining_requirements.txt && python run_remaining.py
-3. Wait for PYTHON EXPERIMENTS COMPLETE; check R status and the printed
-   output folder. No earlier results are overwritten.
-4. Rscript must be installed/on PATH for automatic R analysis. If not,
-   the Python experiment and draft report still complete. After R is set up:
-   Rscript analyse_results.R final_simulation_YOUR_TIMESTAMP
-   (replace the folder name with the exact printed name).
-5. To do a shorter test only: python run_remaining.py --quick --replicates 1
+# Running the integrated model: Beyond Pilots
+See `REPRODUCIBILITY.md` in the repository root for the full step-by-step guide. In short:
+
+1. Put the contents of `06-datasets/synthetic-inputs/`, `08-python-and-r/learning-steps/` and this folder together in one working directory.
+2. Install the dependencies:
+   `python -m pip install -r remaining_requirements.txt`
+3. Run the five learning steps in order. They create the `results/` folder that the integrated runner needs:
+   `python step1_store_agents.py`, then `step2_manager_agents.py`, `step3_support_agents.py`, `step4_governance.py` and `step5_scale_up.py`.
+4. Run a short test first (`python run_remaining.py --quick --replicates 1`), then the full batch (`python run_remaining.py`, under a minute on a laptop).
+5. Wait for PYTHON EXPERIMENTS COMPLETE and note the printed output folder. No earlier results are overwritten.
+6. Rscript must be installed and on PATH for the automatic R analysis. Otherwise the Python experiment and draft report still complete, and you can run the R step afterwards:
+   `Rscript analyse_results.R final_simulation_YOUR_TIMESTAMP`
 
 Steps 13–16 are integrated in model.py and run_simulation.py:
 time-based direct/fixed/adaptive rollout, illustrative readiness gates,
