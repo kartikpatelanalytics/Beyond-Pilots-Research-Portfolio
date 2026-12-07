@@ -8,6 +8,7 @@ De-risking the Scale-Up of Artificial Intelligence in Digitally Enabled Circular
 
 | Recommended reading | What it shows |
 | --- | --- |
+| **[Visual Research Journey (PDF)](13-phd-application-portfolio/Beyond_Pilots_Visual_Research_Journey.pdf)** | Colour, 32-page visual walk-through of the whole project: the problem, the five subprojects, key results and how my thinking evolved. |
 | **[Central Idea and Research Journey (PDF)](13-phd-application-portfolio/Beyond_Pilots_Central_Idea_and_Research_Journey.pdf)** | Visual overview of the main research problem, five stages, model evolution and critical reasoning. |
 | **[Overall Research Report — revised (PDF)](12-final-reports/Beyond_Pilots_Overall_Report_REVISED.pdf)** · [Word](12-final-reports/Beyond_Pilots_Overall_Report_REVISED.docx) | Consolidated academic report with methodology, results, limitations and future research. |
 | [Applicant contribution](13-phd-application-portfolio/CONTRIBUTION.md) | Personal work and AI assistance. |
