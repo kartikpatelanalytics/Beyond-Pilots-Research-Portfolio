@@ -14,7 +14,7 @@
 - generate_dataset.py: reproducible generator; requirements.txt: packages used.
 - data_dictionary.csv: column definitions and provenance.
 
-Unzip. To reproduce:
+To reproduce:
 ```bash
 python -m pip install -r requirements.txt
 python generate_dataset.py --source-dir /folder/with/original/downloads --out-dir regenerated
@@ -41,7 +41,7 @@ The three original downloads are not redistributed. Preserve the exact filenames
 - Amaral, C., Fantinato, M. & Peres, S. (2018). Incident management process enriched event log. UCI Machine Learning Repository. DOI: 10.24432/C57S4H. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Kuusisto, A., Latva, J. & Wilén, E. (2026). Food waste dataset: secondary school in Finland 2024-2025, v1. DOI: 10.5281/zenodo.20825233. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Created as an AI-assisted PhD application learning prototype for Kartik Patel. Source inspection, model design, code generation and tests are AI-assisted; do not describe them as independently performed by the applicant unless independently reproduced and understood.
+Created by Kartik Patel as an AI-assisted pre-doctoral learning prototype. Source inspection, model design, code generation and tests were carried out with AI assistance; see the [contribution statement](../../13-phd-application-portfolio/CONTRIBUTION.md).
 
 ## Verified generation
 The generator was rerun with unchanged source files and seed 20261206. All ten generated CSV/JSON files were byte-identical. Every column in the eight simulation tables has an entry in data_dictionary.csv. Structural checks passed (unique keys, referential integrity, no missing generated values, bounded random draws, closed-day zero demand/capacity, capacity limits, probability sums). These checks are software/data verification, not empirical or predictive validation.

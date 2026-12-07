@@ -8,7 +8,7 @@ entries <- unzip(archive,list=TRUE)$Name
 read_member <- function(filename) {
   x <- entries[!grepl("^__MACOSX/",entries) & basename(entries)==filename]
   stopifnot(length(x)==1)
-  con <- unz(archive,x); on.exit(close(con))
+  con <- unz(archive,x)  # read.csv opens and closes the connection itself
   read.csv(con,stringsAsFactors=FALSE)
 }
 r <- read_member("run_summary.csv"); d <- read_member("daily_network.csv")

@@ -2,13 +2,13 @@
 This pack completes the analytical scope of Steps 3–13 using the existing original simulation archive. It does not contain new simulation seeds, primary organisational observations, or expert survey responses. Keep the original archive unchanged; it is not duplicated here.
 
 ## Reproduce
-1. Python 3 with pandas, numpy and matplotlib (versions in analysis_manifest.json).
+1. Python 3.12 or later. Install the dependencies with `python -m pip install -r requirements.txt` (pandas, numpy, matplotlib and scipy; the versions used are in analysis_manifest.json).
 2. From this extracted pack, run:
    python analyse_subproject4.py /path/to/final_simulation_20261206_181647_783966.zip --out ./reproduced
 3. Outputs are written into reproduced/outputs and reproduced/figures; analysis_manifest.json records the SHA-256 and software versions.
-4. Use the optional base R script on Mac to independently cross-check selected H3, H4 and H7 contrasts:
+4. Optionally, use the base R script to cross-check selected H3, H4 and H7 contrasts:
    Rscript verify_core_in_R.R /path/to/original.zip ./reproduced
-   R is unavailable here; this companion was written but not run. Python is the executed primary analysis. R check is intentionally a subset, not a full independent reproduction.
+   This check was run on R 4.3.3 on 7 December 2026 and passed. Python is the executed primary analysis. The R check is intentionally a subset, not a full independent reproduction.
 5. Run the independent Python checks: python verify_analysis.py /path/to/original.zip ./reproduced
 6. Report tables use seed-level means, ranges and conditional MCSE; daily and ticket descriptions are dependent. NaN/blank means undefined/structural NA, never 0.
 
